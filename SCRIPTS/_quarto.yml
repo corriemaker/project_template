@@ -1,0 +1,11 @@
+project:
+  type: default
+
+format:
+  html:
+    embed-resources: true  
+
+knitr:
+  opts_chunk:
+    fig.path: "../results/fig_" 
+    dev: "png"                   
